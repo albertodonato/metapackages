@@ -69,7 +69,7 @@ lint.isort.force-sort-within-sections = true
 expand_tables = [ "tool.tox" ]
 
 [tool.ty]
-rules.unresolved-import = "ignore"
+rules.import-not-found = "ignore"
 
 [tool.tox]
 env_list = [ "check", "lint" ]
